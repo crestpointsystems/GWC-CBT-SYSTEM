@@ -1,0 +1,6 @@
+{
+  "name": "CBT Exam System",
+  "description": "A professional computer-based testing system for schools and professional examination centers, featuring full-screen lock, real-time tracking, offline resilience, and beautiful result slips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
